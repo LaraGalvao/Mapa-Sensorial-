@@ -292,7 +292,7 @@ Banco de dados para persistência; interface acessível para computador e celula
 
 #### Integrante 1 — José Henrique Varão Rodrigues
 
-Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
+Durante a disciplina, aprendi que a computação vai muito além da programação, pois pode ser utilizada para compreender problemas e desenvolver soluções que contribuam para a sociedade. Conheci os fundamentos do pensamento computacional que ajudam a organizar problemas e encontrar maneiras de resolvê-los. Também desenvolvi conhecimentos em Python podendo agora construir sistemas CRUD. A elaboração do projeto Mapa Sensorial foi importante para colocar esses conhecimentos em prática, pois permitiu perceber como a programação pode ser aplicada a uma necessidade real, contribuindo para a inclusão, a acessibilidade e a qualidade de vida das pessoas no espectro autista. Além disso, aprendi sobre a relação entre hardware e software e sobre o funcionamento básico da arquitetura de Von Neumann. De modo geral, a disciplina contribuiu para desenvolver meu raciocínio lógico, minha capacidade de resolver problemas de forma organizada e compreensão sobre como a tecnologia pode ser utilizada para tantas inovações.
 
 #### Integrante 2 — Heitor Guinzani de Vasconcelos
 
