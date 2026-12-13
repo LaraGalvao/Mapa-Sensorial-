@@ -1,77 +1,85 @@
-Mapa Sensorial
+# Mapa Sensorial
 
-Sistema de relatos de estímulos sensoriais em locais — Desafio Computacional: Da ideia à solução (P3)
+Sistema de relatos de estímulos sensoriais em locais — **Desafio Computacional: Da ideia à solução (P3)**
 
-Identificação da equipe
+## Identificação da equipe
 
-• Integrantes:
-• José Henrique Varão Rodrigues
-• Heitor Guinzani de Vasconcelos
-• Lara Jamile Pereira Galvão da Silva
-• Larah Sofia Everton Gomes Rabelo
-• Maria Luiza Teixeira Oliveira
-• Yuri Sousa Alves
-• Curso: Bacharelado Interdisciplinar em Ciências e Tecnologia
-• Instituição: Universidade Federal do Maranhão (UFMA)
-• Disciplina: Fundamentos da Computação
-• Professor: Rondineli Seba Salomão
+- **Integrantes:**
+  - José Henrique Varão Rodrigues
+  - Heitor Guinzani de Vasconcelos
+  - Lara Jamile Pereira Galvão da Silva
+  - Larah Sofia Everton Gomes Rabelo
+  - Maria Luiza Teixeira Oliveira
+  - Yuri Sousa Alves
+- **Curso:** Bacharelado Interdisciplinar em Ciências e Tecnologia
+- **Instituição:** Universidade Federal do Maranhão (UFMA)
+- **Disciplina:** Fundamentos da Computação
+- **Professor:** Rondineli Seba Salomão
 
-Protótipo: epec.py — para executar: python epec.py (Python 3.10 ou superior, pois usa match case; sem bibliotecas externas).
+**Protótipo:** [`epec.py`](epec.py) — para executar: `python epec.py` (Python 3.10 ou superior, pois usa `match case`; sem bibliotecas externas).
 
-Etapa 1 — Compreensão do problema
+---
 
-1.1 Qual problema será resolvido?
+## Etapa 1 — Compreensão do problema
+
+### 1.1 Qual problema será resolvido?
 
 A experiência de frequentar um espaço (shopping, biblioteca, escola, restaurante, terminal, ônibus) varia muito de pessoa para pessoa. Para muitas pessoas no espectro autista, barulho intenso, iluminação forte, cheiros marcantes, texturas e temperaturas desconfortáveis influenciam diretamente a experiência de deslocamento e permanência em um local. A falta de informação antecipada torna a atividade imprevisível e desgastante, podendo levar à desistência da visita ou à interrupção da atividade.
 
-Problema: a dificuldade de obter informações prévias e organizadas sobre as condições sensoriais de diferentes locais, antes do deslocamento. A proposta não impede ninguém de frequentar um espaço: oferece informação para uma escolha consciente e para o planejamento da visita.
+**Problema:** a dificuldade de obter informações prévias e organizadas sobre as condições sensoriais de diferentes locais, antes do deslocamento. A proposta não impede ninguém de frequentar um espaço: oferece informação para uma escolha consciente e para o planejamento da visita.
 
-1.2 Quem será beneficiado?
+### 1.2 Quem será beneficiado?
 
-• Diretamente: pessoas no espectro autista que querem conhecer as características sensoriais de um local antes de ir, além de familiares, acompanhantes e cuidadores que participam do planejamento.
-• Indiretamente: estabelecimentos, instituições de ensino, espaços culturais, serviços de transporte e gestores públicos, que podem usar os relatos para identificar pontos de melhoria em acessibilidade.
+- **Diretamente:** pessoas no espectro autista que querem conhecer as características sensoriais de um local antes de ir, além de familiares, acompanhantes e cuidadores que participam do planejamento.
+- **Indiretamente:** estabelecimentos, instituições de ensino, espaços culturais, serviços de transporte e gestores públicos, que podem usar os relatos para identificar pontos de melhoria em acessibilidade.
 
-1.3 Como a computação pode contribuir?
+### 1.3 Como a computação pode contribuir?
 
-A computação coleta, organiza e processa relatos de visitantes em categorias padronizadas. O sistema permite cadastrar locais, registrar avaliações, consultar locais e visualizar um perfil sensorial calculado a partir dos relatos. As notas viram médias e classificações, e estímulos classificados como altos geram dicas de preparo. Assim, observações individuais se transformam em informação estruturada que apoia o planejamento da mobilidade.
+A computação coleta, organiza e processa relatos de visitantes em categorias padronizadas. O sistema permite cadastrar locais, registrar avaliações, consultar locais e visualizar um **perfil sensorial** calculado a partir dos relatos. As notas viram médias e classificações, e estímulos classificados como altos geram **dicas de preparo**. Assim, observações individuais se transformam em informação estruturada que apoia o planejamento da mobilidade.
 
-Etapa 2 — Pensamento computacional
+---
 
-2.1 Decomposição
+## Etapa 2 — Pensamento computacional
 
-O problema geral (permitir que alguém conheça as condições sensoriais de um local antes de visitá-lo) foi dividido em tarefas menores:
+### 2.1 Decomposição
 
-Tarefa	Função no código
-Cadastro de locais	criar_local()
-Consulta de locais	listar_locais()
-Registro de relatos	adicionar_relato()
-Cálculo das médias	calcular_media()
-Classificação dos resultados	classificar_media()
-Perfil sensorial completo	gerar_perfil(), mostrar_perfil()
-Orientações de preparo	dicionário DICAS
-Resumo geral do ambiente	resumo_geral()
-Manutenção dos cadastros	atualizar_local(), remover_local()
+O problema geral (*permitir que alguém conheça as condições sensoriais de um local antes de visitá-lo*) foi dividido em tarefas menores:
 
-2.2 Reconhecimento de padrões
+| Tarefa | Função no código |
+|---|---|
+| Cadastro de locais | `criar_local()` |
+| Consulta de locais | `listar_locais()` |
+| Registro de relatos | `adicionar_relato()` |
+| Cálculo das médias | `calcular_media()` |
+| Classificação dos resultados | `classificar_media()` |
+| Perfil sensorial completo | `gerar_perfil()`, `mostrar_perfil()` |
+| Orientações de preparo | dicionário `DICAS` |
+| Resumo geral do ambiente | `resumo_geral()` |
+| Manutenção dos cadastros | `atualizar_local()`, `remover_local()` |
 
-• Todo relato tem a mesma estrutura: uma nota para barulho, luz, cheiro, textura e temperatura, mais um comentário opcional.
-• Como todos os estímulos usam a mesma escala (1 a 5), o mesmo procedimento de cálculo e classificação é aplicado a cada um (por isso o laço for estimulo in ESTIMULOS).
-• Há uma relação fixa entre estímulo classificado como alto e dica de preparo (ex.: barulho alto → protetor auricular; luz alta → óculos escuros ou boné).
+### 2.2 Reconhecimento de padrões
 
-2.3 Abstração
+- Todo relato tem a mesma estrutura: uma nota para barulho, luz, cheiro, textura e temperatura, mais um comentário opcional.
+- Como todos os estímulos usam a mesma escala (1 a 5), o **mesmo procedimento** de cálculo e classificação é aplicado a cada um (por isso o laço `for estimulo in ESTIMULOS`).
+- Há uma relação fixa entre *estímulo classificado como alto* e *dica de preparo* (ex.: barulho alto → protetor auricular; luz alta → óculos escuros ou boné).
 
-Um local é representado apenas por: identificador, nome, tipo e lista de relatos. Cada relato guarda as cinco notas e um comentário.
+### 2.3 Abstração
 
-Ficaram de fora, nesta primeira versão: dimensões, lotação, localização exata, horário, acessibilidade física, clima, etc. Foram escolhidos cinco estímulos relevantes e uma escala única de 1 a 5. Para temperatura, a nota representa o desconforto térmico (frio ou calor), não graus Celsius.
+Um local é representado apenas por: **identificador, nome, tipo e lista de relatos**. Cada relato guarda as cinco notas e um comentário.
 
-2.4 Estratégia de solução
+Ficaram de fora, nesta primeira versão: dimensões, lotação, localização exata, horário, acessibilidade física, clima, etc. Foram escolhidos cinco estímulos relevantes e uma **escala única de 1 a 5**. Para temperatura, a nota representa o **desconforto térmico** (frio ou calor), não graus Celsius.
 
-Protótipo de terminal em Python, com menu interativo. Os dados ficam em listas e dicionários; cada local recebe vários relatos, usados para calcular o perfil sensorial. O menu se repete até o usuário escolher sair, e cada opção aciona uma função específica.
+### 2.4 Estratégia de solução
 
-Etapa 3 — Representação da solução
+Protótipo de terminal em Python, com menu interativo. Os dados ficam em **listas e dicionários**; cada local recebe vários relatos, usados para calcular o perfil sensorial. O menu se repete até o usuário escolher sair, e cada opção aciona uma função específica.
 
-3.1 Pseudocódigo geral
+---
 
+## Etapa 3 — Representação da solução
+
+### 3.1 Pseudocódigo geral
+
+```text
 INÍCIO
   carregar os dados iniciais dos locais
   REPETIR
@@ -91,9 +99,11 @@ INÍCIO
     SENÃO: informar que a opção é inválida
   ATÉ que a opção escolhida seja 0
 FIM
+```
 
-3.2 Fluxograma
+### 3.2 Fluxograma
 
+```mermaid
 flowchart TD
     A([Início]) --> B[Carregar dados iniciais]
     B --> C[/Mostrar menu e ler opção/]
@@ -113,18 +123,21 @@ flowchart TD
     I --> C
     J --> C
     K --> C
+```
 
-3.3 Entradas, processamento e saídas
+### 3.3 Entradas, processamento e saídas
 
-Elemento	Descrição
-Entradas	Nome e tipo do local; notas de 1 a 5 para barulho, luz, cheiro, textura e temperatura; comentário opcional; opção do menu.
-Processamento	Validação das entradas; cadastro, busca, atualização e remoção de locais; inclusão de relatos; cálculo das médias; classificação; contagem de estímulos altos; seleção das dicas.
-Saídas	Lista de locais; mensagens de confirmação ou erro; perfil sensorial com médias e classificações; resumo geral; dicas de preparo; comentários registrados.
+| Elemento | Descrição |
+|---|---|
+| **Entradas** | Nome e tipo do local; notas de 1 a 5 para barulho, luz, cheiro, textura e temperatura; comentário opcional; opção do menu. |
+| **Processamento** | Validação das entradas; cadastro, busca, atualização e remoção de locais; inclusão de relatos; cálculo das médias; classificação; contagem de estímulos altos; seleção das dicas. |
+| **Saídas** | Lista de locais; mensagens de confirmação ou erro; perfil sensorial com médias e classificações; resumo geral; dicas de preparo; comentários registrados. |
 
-3.4 Representação dos dados
+### 3.4 Representação dos dados
 
 Lista de dicionários: cada dicionário é um local, com uma lista interna de relatos.
 
+```python
 local = {
     "id": 1,
     "nome": "Shopping Central",
@@ -137,92 +150,100 @@ local = {
         }
     ]
 }
+```
 
-A lista guarda vários locais; os dicionários associam cada informação a uma chave (nome, tipo, barulho...); a lista relatos permite várias avaliações por local.
+A lista guarda vários locais; os dicionários associam cada informação a uma chave (nome, tipo, barulho...); a lista `relatos` permite várias avaliações por local.
 
-3.5 Critérios de classificação
+### 3.5 Critérios de classificação
 
-Resultado da média	Classificação
-Sem relatos	Sem dados
-Média ≥ 4,0	Alto
-2,5 ≤ média < 4,0	Moderado
-Média < 2,5	Baixo
+| Resultado da média | Classificação |
+|---|---|
+| Sem relatos | Sem dados |
+| Média ≥ 4,0 | Alto |
+| 2,5 ≤ média < 4,0 | Moderado |
+| Média < 2,5 | Baixo |
 
-Classificação geral, conforme o número de estímulos altos:
+Classificação geral, conforme o número de estímulos **altos**:
 
-• Nenhum: o local tende a ser tranquilo.
-• 1 ou 2: há estímulos fortes; recomenda-se preparação antes da visita.
-• 3 ou mais: local muito estimulante; considerar visita acompanhada e em horário mais calmo.
+- **Nenhum:** o local tende a ser tranquilo.
+- **1 ou 2:** há estímulos fortes; recomenda-se preparação antes da visita.
+- **3 ou mais:** local muito estimulante; considerar visita acompanhada e em horário mais calmo.
 
-Esses limites são critérios definidos para o protótipo. Não representam avaliação clínica, diagnóstico ou medida universal de conforto sensorial.
+> Esses limites são critérios definidos para o protótipo. Não representam avaliação clínica, diagnóstico ou medida universal de conforto sensorial.
 
-Etapa 4 — Implementação / prototipação
+---
 
-Arquivo: epec.py. Python puro, em modo texto, sem bibliotecas externas.
+## Etapa 4 — Implementação / prototipação
 
-4.1 Fundamentos computacionais utilizados
+Arquivo: [`epec.py`](epec.py). Python puro, em modo texto, sem bibliotecas externas.
 
-Variáveis, constantes e tipos de dados
+### 4.1 Fundamentos computacionais utilizados
 
-Tipo	Uso no programa
-str	nomes, tipos de local, comentários, opção do menu
-int	identificadores e notas de 1 a 5
-float	médias calculadas
-list	conjunto de locais e de relatos de cada local
-dict	locais, relatos, dicas e perfil
-tuple	ESTIMULOS (conjunto fixo e imutável)
-bool	variável executando, que controla o menu
+**Variáveis, constantes e tipos de dados**
 
-Constantes NOTA_MIN, NOTA_MAX, LIMITE_ALTO e LIMITE_MODERADO centralizam os valores de validação e classificação.
+| Tipo | Uso no programa |
+|---|---|
+| `str` | nomes, tipos de local, comentários, opção do menu |
+| `int` | identificadores e notas de 1 a 5 |
+| `float` | médias calculadas |
+| `list` | conjunto de locais e de relatos de cada local |
+| `dict` | locais, relatos, dicas e perfil |
+| `tuple` | `ESTIMULOS` (conjunto fixo e imutável) |
+| `bool` | variável `executando`, que controla o menu |
 
-Operadores: aritméticos (soma e divisão no cálculo da média), relacionais (comparação com os limites) e lógicos/encadeados (not, minimo <= int(valor) <= maximo).
+Constantes `NOTA_MIN`, `NOTA_MAX`, `LIMITE_ALTO` e `LIMITE_MODERADO` centralizam os valores de validação e classificação.
 
-Condicionais: if / elif / else em classificar_media(); match case no menu (main()) e em resumo_geral().
+**Operadores:** aritméticos (soma e divisão no cálculo da média), relacionais (comparação com os limites) e lógicos/encadeados (`not`, `minimo <= int(valor) <= maximo`).
 
-Repetição: while mantém o menu ativo e repete a leitura até a entrada ser válida; for percorre locais, relatos e estímulos.
+**Condicionais:** `if / elif / else` em `classificar_media()`; `match case` no menu (`main()`) e em `resumo_geral()`.
 
-Funções (decomposição no código)
+**Repetição:** `while` mantém o menu ativo e repete a leitura até a entrada ser válida; `for` percorre locais, relatos e estímulos.
 
-• Entrada e validação: ler_texto(), ler_inteiro()
-• Dados: dados_iniciais(), proximo_id(), buscar_local()
-• Processamento: calcular_media(), classificar_media(), gerar_perfil(), resumo_geral()
-• Gerenciamento: criar_local(), listar_locais(), atualizar_local(), remover_local()
-• Relatos e perfil: adicionar_relato(), mostrar_perfil()
-• Interface: mostrar_menu(), main()
+**Funções (decomposição no código)**
 
-4.2 Operações CRUD
+- Entrada e validação: `ler_texto()`, `ler_inteiro()`
+- Dados: `dados_iniciais()`, `proximo_id()`, `buscar_local()`
+- Processamento: `calcular_media()`, `classificar_media()`, `gerar_perfil()`, `resumo_geral()`
+- Gerenciamento: `criar_local()`, `listar_locais()`, `atualizar_local()`, `remover_local()`
+- Relatos e perfil: `adicionar_relato()`, `mostrar_perfil()`
+- Interface: `mostrar_menu()`, `main()`
 
-Operação	Função	Finalidade
-Create	criar_local()	Cadastrar novo local
-Read	listar_locais()	Consultar locais cadastrados
-Update	atualizar_local()	Alterar nome e tipo de um local
-Delete	remover_local()	Excluir um local
+### 4.2 Operações CRUD
 
-adicionar_relato() também é uma operação de criação, pois acrescenta um relato à lista interna do local.
+| Operação | Função | Finalidade |
+|---|---|---|
+| Create | `criar_local()` | Cadastrar novo local |
+| Read | `listar_locais()` | Consultar locais cadastrados |
+| Update | `atualizar_local()` | Alterar nome e tipo de um local |
+| Delete | `remover_local()` | Excluir um local |
 
-4.3 Validação e boas práticas
+`adicionar_relato()` também é uma operação de criação, pois acrescenta um relato à lista interna do local.
 
-• ler_texto() impede campos obrigatórios vazios.
-• ler_inteiro() aceita apenas dígitos dentro do intervalo permitido (notas de 1 a 5).
-• buscar_local() devolve o local ou None, e todas as operações tratam o caso de local inexistente.
-• Nomes descritivos, comentários e docstrings.
+### 4.3 Validação e boas práticas
 
-4.4 Relação com a arquitetura de Von Neumann
+- `ler_texto()` impede campos obrigatórios vazios.
+- `ler_inteiro()` aceita apenas dígitos dentro do intervalo permitido (notas de 1 a 5).
+- `buscar_local()` devolve o local ou `None`, e todas as operações tratam o caso de local inexistente.
+- Nomes descritivos, comentários e docstrings.
 
-Componente	No programa
-Entrada	input() recebe os dados digitados
-Memória	variáveis, listas, tuplas e dicionários guardam os dados durante a execução
-Processamento (CPU)	executa busca, cálculo, validação e classificação (ciclo busca–decodificação–execução)
-Saída	print() exibe menus, resultados e dicas
+### 4.4 Relação com a arquitetura de Von Neumann
 
-O código Python é software; suas instruções são executadas pelo hardware do computador.
+| Componente | No programa |
+|---|---|
+| Entrada | `input()` recebe os dados digitados |
+| Memória | variáveis, listas, tuplas e dicionários guardam os dados durante a execução |
+| Processamento (CPU) | executa busca, cálculo, validação e classificação (ciclo busca–decodificação–execução) |
+| Saída | `print()` exibe menus, resultados e dicas |
 
-4.5 Funcionamento esperado
+O código Python é **software**; suas instruções são executadas pelo **hardware** do computador.
 
-Ao iniciar, o programa carrega dois locais de exemplo (Shopping Central e Biblioteca Municipal) e exibe o menu. No registro de relato, o usuário escolhe um local e dá uma nota a cada estímulo (comentário opcional). Ao pedir o perfil, o sistema calcula as médias, classifica cada estímulo, mostra um resumo geral e, para os estímulos altos, exibe as dicas de preparo e os comentários dos visitantes.
+### 4.5 Funcionamento esperado
+
+Ao iniciar, o programa carrega dois locais de exemplo (**Shopping Central** e **Biblioteca Municipal**) e exibe o menu. No registro de relato, o usuário escolhe um local e dá uma nota a cada estímulo (comentário opcional). Ao pedir o perfil, o sistema calcula as médias, classifica cada estímulo, mostra um resumo geral e, para os estímulos **altos**, exibe as dicas de preparo e os comentários dos visitantes.
 
 Exemplo de saída para o Shopping Central (opção 4):
 
+```text
 === PERFIL SENSORIAL: Shopping Central (shopping) ===
 Baseado em 2 relato(s)
 
@@ -242,54 +263,64 @@ Dicas de preparo:
 Comentários de visitantes:
   * Muito cheio aos sábados.
   * Praça de alimentação é intensa.
+```
 
-Etapa 5 — Reflexão crítica
+---
 
-5.1 Aprendizados da atividade
+## Etapa 5 — Reflexão crítica
 
-O desenvolvimento aplicou os conteúdos da disciplina a uma situação concreta: antes de programar, é preciso compreender o problema, identificar quem será beneficiado e selecionar as informações relevantes. Os quatro pilares do pensamento computacional foram aplicados: a decomposição transformou a proposta em funcionalidades, o reconhecimento de padrões padronizou relatos e classificações, a abstração definiu o que representar nesta versão e os algoritmos ordenaram as ações. Na implementação foram exercitados variáveis, tipos de dados, operadores, condicionais, repetição, funções, listas, dicionários, validação de entradas e CRUD.
+### 5.1 Aprendizados da atividade
 
-5.2 Limitações da versão atual
+O desenvolvimento aplicou os conteúdos da disciplina a uma situação concreta: antes de programar, é preciso compreender o problema, identificar quem será beneficiado e selecionar as informações relevantes. Os quatro pilares do pensamento computacional foram aplicados: a **decomposição** transformou a proposta em funcionalidades, o **reconhecimento de padrões** padronizou relatos e classificações, a **abstração** definiu o que representar nesta versão e os **algoritmos** ordenaram as ações. Na implementação foram exercitados variáveis, tipos de dados, operadores, condicionais, repetição, funções, listas, dicionários, validação de entradas e CRUD.
 
-• Os dados ficam apenas na memória: novos cadastros e relatos não são preservados ao encerrar o programa (sem banco de dados ou arquivo).
-• A interação é só pelo terminal, sem interface gráfica ou aplicativo.
-• Não há GPS, mapas, geolocalização ou rotas; a relação com mobilidade está no apoio à escolha e ao planejamento do destino, não na navegação.
-• As avaliações dependem de horário, lotação, condições do ambiente e percepção individual.
-• As médias resumem os relatos, mas não garantem que todos terão a mesma experiência.
-• As dicas são orientações gerais predefinidas e não substituem as preferências e estratégias de cada pessoa.
+### 5.2 Limitações da versão atual
 
-5.3 Possibilidades de evolução
+- Os dados ficam apenas na memória: novos cadastros e relatos **não são preservados** ao encerrar o programa (sem banco de dados ou arquivo).
+- A interação é só pelo terminal, sem interface gráfica ou aplicativo.
+- Não há GPS, mapas, geolocalização ou rotas; a relação com mobilidade está no **apoio à escolha e ao planejamento do destino**, não na navegação.
+- As avaliações dependem de horário, lotação, condições do ambiente e percepção individual.
+- As médias resumem os relatos, mas não garantem que todos terão a mesma experiência.
+- As dicas são orientações gerais predefinidas e não substituem as preferências e estratégias de cada pessoa.
+
+### 5.3 Possibilidades de evolução
 
 Banco de dados para persistência; interface acessível para computador e celular; consulta de locais em mapa; data e horário nas avaliações, com filtros; exibição da quantidade de relatos e aviso de perfis com poucos dados; preferências individuais de cada usuário. A coleta e exibição de relatos deve considerar privacidade, consentimento, moderação e proteção contra informações falsas ou ofensivas.
 
-5.4 Testemunho individual dos integrantes
+### 5.4 Testemunho individual dos integrantes
 
-Cada integrante deve preencher o próprio texto, sem atribuir a experiência de uma pessoa aos demais.
+> Cada integrante deve preencher o próprio texto, sem atribuir a experiência de uma pessoa aos demais.
 
-Integrante 1 — José Henrique Varão Rodrigues
-
-Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
-
-Integrante 2 — Heitor Guinzani de Vasconcelos
+#### Integrante 1 — José Henrique Varão Rodrigues
 
 Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
 
-Integrante 3 — Lara Jamile Pereira Galvão da Silva
+#### Integrante 2 — Heitor Guinzani de Vasconcelos
 
 Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
 
-Integrante 4 — Larah Sofia Everton Gomes Rabelo
+#### Integrante 3 — Lara Jamile Pereira Galvão da Silva
 
 Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
 
-Integrante 5 — Maria Luiza Teixeira Oliveira
+#### Integrante 4 — Larah Sofia Everton Gomes Rabelo
 
 Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
 
-Integrante 6 — Yuri Sousa Alves
+#### Integrante 5 — Maria Luiza Teixeira Oliveira
 
 Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
 
-Considerações finais
+#### Integrante 6 — Yuri Sousa Alves
+
+Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
+
+---
+
+## Considerações finais
 
 O Mapa Sensorial usa a computação para enfrentar uma dificuldade cotidiana ligada à previsibilidade dos ambientes e ao planejamento da mobilidade. A partir de relatos organizados sobre barulho, luz, cheiro, textura e temperatura, o sistema gera um perfil sensorial simplificado que ajuda o visitante a conhecer o destino antes de sair de casa. Embora seja um protótipo introdutório e sem navegação por mapas, ele estabelece uma base para evoluções e mostra o potencial da tecnologia como instrumento de informação, autonomia e inclusão.
+
+## Referências
+
+- Enunciado: *AVALIAÇÃO P3 — Atividade: Desafio Computacional — Da ideia à solução*.
+- Protótipo: `epec.py` — Mapa Sensorial.
