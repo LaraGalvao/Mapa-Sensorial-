@@ -304,7 +304,7 @@ O que aprendi na disciplina foi bastante sobre programação em Python, desde os
 
 #### Integrante 4 — Larah Sofia Everton Gomes Rabelo
 
-Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
+Durante o desenvolvimento da atividade, aprendi que a computação não serve apenas para criar sistemas complexos, mas também para resolver problemas reais e tornar o dia a dia das pessoas mais inclusivo. A parte em que tive maior participação foi na montagem de ideias. Os conteúdos de pensamento computacional, lógica de programação em Python e teoria da computação (como a integração entre hardware e software) foram importantes porque me ajudaram a enxergar como transformar ideias em uma solução prática, no caso, entender como sensores e dispositivos captariam informações sobre barulho ou aglomerações para o sistema processar e indicar caminhos mais tranquilos para pessoas autistas. Uma dificuldade que encontrei foi justamente entender como adaptar algo tão subjetivo, que é a sensibilidade de cada pessoa, para dentro da lógica de um sistema, e procurei superá-la pesquisando mais sobre o tema e quebrando o problema em etapas menores para conseguir definir o que o aplicativo realmente precisava fazer.
 
 #### Integrante 5 — Maria Luiza Teixeira Oliveira
 
