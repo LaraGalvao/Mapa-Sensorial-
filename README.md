@@ -319,8 +319,3 @@ Durante o desenvolvimento da atividade, aprendi que [descrever o principal apren
 ## Considerações finais
 
 O Mapa Sensorial usa a computação para enfrentar uma dificuldade cotidiana ligada à previsibilidade dos ambientes e ao planejamento da mobilidade. A partir de relatos organizados sobre barulho, luz, cheiro, textura e temperatura, o sistema gera um perfil sensorial simplificado que ajuda o visitante a conhecer o destino antes de sair de casa. Embora seja um protótipo introdutório e sem navegação por mapas, ele estabelece uma base para evoluções e mostra o potencial da tecnologia como instrumento de informação, autonomia e inclusão.
-
-## Referências
-
-- Enunciado: *AVALIAÇÃO P3 — Atividade: Desafio Computacional — Da ideia à solução*.
-- Protótipo: `epec.py` — Mapa Sensorial.
