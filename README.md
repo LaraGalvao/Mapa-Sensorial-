@@ -4,11 +4,17 @@ Sistema de relatos de estímulos sensoriais em locais — Desafio Computacional:
 
 Identificação da equipe
 
-• Integrantes: [inserir nomes completos de todos os integrantes]
-• Curso: [inserir curso]
-• Instituição: [inserir instituição]
-• Disciplina: [inserir disciplina]
-• Professor(a): [inserir nome]
+• Integrantes:
+• José Henrique Varão Rodrigues
+• Heitor Guinzani de Vasconcelos
+• Lara Jamile Pereira Galvão da Silva
+• Larah Sofia Everton Gomes Rabelo
+• Maria Luiza Teixeira Oliveira
+• Yuri Sousa Alves
+• Curso: Bacharelado Interdisciplinar em Ciências e Tecnologia
+• Instituição: Universidade Federal do Maranhão (UFMA)
+• Disciplina: Fundamentos da Computação
+• Professor: Rondineli Seba Salomão
 
 Protótipo: epec.py — para executar: python epec.py (Python 3.10 ou superior, pois usa match case; sem bibliotecas externas).
 
@@ -260,19 +266,29 @@ Banco de dados para persistência; interface acessível para computador e celula
 
 Cada integrante deve preencher o próprio texto, sem atribuir a experiência de uma pessoa aos demais.
 
-Integrante 1 — [nome completo]
+Integrante 1 — José Henrique Varão Rodrigues
 
 Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
 
-Integrante 2 — [nome completo]
+Integrante 2 — Heitor Guinzani de Vasconcelos
 
 Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
 
-Integrante 3 — [nome completo]
+Integrante 3 — Lara Jamile Pereira Galvão da Silva
 
 Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
 
-(Equipes de 4 ou 5 integrantes: acrescentar um testemunho para cada participante.)
+Integrante 4 — Larah Sofia Everton Gomes Rabelo
+
+Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
+
+Integrante 5 — Maria Luiza Teixeira Oliveira
+
+Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
+
+Integrante 6 — Yuri Sousa Alves
+
+Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
 
 Considerações finais
 
