@@ -300,7 +300,7 @@ Durante o desenvolvimento da atividade, aprendi que [descrever o principal apren
 
 #### Integrante 3 — Lara Jamile Pereira Galvão da Silva
 
-Durante o desenvolvimento da atividade, aprendi que [descrever o principal aprendizado]. A parte em que tive maior participação foi [descrever a contribuição]. Os conteúdos de [mencionar os conteúdos estudados] foram importantes porque [explicar como foram aplicados]. Uma dificuldade que encontrei foi [descrever a dificuldade] e procurei superá-la por meio de [explicar a estratégia utilizada].
+O que aprendi na disciplina foi bastante sobre programação em Python, desde os conceitos básicos até estruturas de dados como listas e dicionários, que foram essenciais no projeto para guardar os locais e os relatos de cada um. Também aprendi a diferença entre software e hardware e conheci as partes do hardware, como a CPU, a memória e os dispositivos de entrada e saída, e entendi como o código Python (software) é executado pela CPU (hardware). A parte em que tive maior participação foi a organização do trabalho no GitHub. Esses conteúdos foram importantes porque permitiram entender como o Mapa Sensorial funciona por dentro: o programa recebe dados pelo teclado, guarda tudo na memória, processa os dados na CPU e mostra o resultado na tela. Uma dificuldade que encontrei foi entender como os dicionários se conectam com as listas dentro do código e procurei superá-la por meio da releitura do conteúdo estudado e da análise do código do protótipo, testando o programa para ver como cada parte funcionava.
 
 #### Integrante 4 — Larah Sofia Everton Gomes Rabelo
 
