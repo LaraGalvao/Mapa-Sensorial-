@@ -312,6 +312,7 @@ Durante o desenvolvimento da atividade, aprendi que [descrever o principal apren
 #### Integrante 6 — Yuri Sousa Alves
 
 Durante o desenvolvimento da atividade, aprendi que a programação pode ser utilizada para resolver problemas reais e ajudar as pessoas no dia a dia. Com o projeto Mapa Sensorial, entendi como a tecnologia pode contribuir para que pessoas com sensibilidade sensorial conheçam melhor os ambientes antes de visitá-los. Minha maior participação foi na organização e no desenvolvimento das funcionalidades do sistema. Os conteúdos de lógica de programação, pensamento computacional, variáveis, condicionais, funções e listas foram importantes para cadastrar locais, registrar avaliações e calcular as médias dos estímulos sensoriais. Uma dificuldade que encontrei foi organizar os dados e fazer as funções trabalharem corretamente. Para superar isso, procurei revisar o código, realizar testes e corrigir os erros encontrados. Com essa experiência, consegui ampliar meus conhecimentos e compreender melhor como aplicar na prática os conteúdos estudados em sala de aula.
+
 ---
 
 ## Considerações finais
